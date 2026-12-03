@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Raw downloads: 01_data.ipynb re-downloads these from NOAA if they are missing
+data/*.csv.gz
+data/raw_*.csv
+*.docx
+
+# Old working notebooks and course material (not part of the submission)
+archive/
+Class-Imbalances.pdf
+
+# Office lock files
+~$*
